@@ -1,0 +1,22 @@
+{
+  "entradas": {
+    "Sopa de Lima": {"precio": 85, "descripcion": "Caldo de pollo con lima, tortilla y aguacate", "alergenos": "gluten, lácteos"},
+    "Guacamole": {"precio": 75, "descripcion": "Aguacate fresco con jitomate, cebolla y cilantro", "alergenos": "ninguno"},
+    "Elote Asado": {"precio": 60, "descripcion": "Elote con mayonesa, queso cotija y chile", "alergenos": "lácteos, huevo"}
+  },
+  "platos_fuertes": {
+    "Tacos de Birria": {"precio": 145, "descripcion": "3 tacos de res estofada con consomé", "alergenos": "gluten"},
+    "Enchiladas Verdes": {"precio": 120, "descripcion": "3 enchiladas con salsa verde, crema y queso", "alergenos": "lácteos, gluten"},
+    "Pollo a la Fogata": {"precio": 165, "descripcion": "Pechuga asada con salsa de chile ancho y arroz", "alergenos": "ninguno"},
+    "Quesadillas de Huitlacoche": {"precio": 110, "descripcion": "2 quesadillas con huitlacoche y flor de calabaza", "alergenos": "lácteos, gluten"}
+  },
+  "postres": {
+    "Churros con Chocolate": {"precio": 70, "descripcion": "Churros con cajeta y chocolate caliente", "alergenos": "gluten, lácteos, huevo"},
+    "Flan Napolitano": {"precio": 65, "descripcion": "Flan casero con caramelo y crema", "alergenos": "lácteos, huevo"}
+  },
+  "bebidas": {
+    "Agua Fresca": {"precio": 35, "descripcion": "Jamaica, horchata o tamarindo", "alergenos": "ninguno"},
+    "Michelada": {"precio": 80, "descripcion": "Cerveza con clamato, limón y sal", "alergenos": "gluten"},
+    "Café de Olla": {"precio": 40, "descripcion": "Café con canela y piloncillo", "alergenos": "ninguno"}
+  }
+}
